@@ -15,7 +15,9 @@ def function_2(x, y: int=0):
     return x*y
 ```
 
-The new node has only one input socket. The value of `y` can be set in the properties panel. To open that, hover over the node and click the small gear icon. As `y` had type `int`, it is now represented there with a spinbox, default value equal to the function default `0`. 
+The new node has only one input socket. The value of `y` can be set in the properties panel. To open that, hover over the node and click the small gear icon. As `y` had type `int`, it is now represented there with a spinbox, default value equal to the function default `0`.
+
+Check out the code-button when hovering over the node. A code editor opens, showing you the function you just pasted. Here you can still modify it. 
 
 ## Library Nodes
 
