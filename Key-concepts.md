@@ -8,7 +8,7 @@ def function_1(x, y):
     return x*y
 ```
 
-you will see a node with two **input sockets** (the dots on the left side of a node) and one output socket (to the right). sciplex-flow automatically detects the number of inputs and outputs and represents them as sockets. Sockets represent data flows and can be connected with each other. In some cases, you want function-inputs to be represented as adjustable parameters rather than socket. Try pasting this:
+you will see a node with two **input sockets** (the circles on the left side of a node) and one output socket (to the right). sciplex-flow automatically detects the number of inputs and outputs and represents them as sockets. Sockets represent data flows and can be connected with each other. In some cases, you want function-inputs to be represented as adjustable parameters rather than socket. Try pasting this:
 
 ```
 def function_2(x, y: int=0):
