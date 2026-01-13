@@ -1,4 +1,4 @@
-Welcome to the sciplex-flow wiki!
+## Welcome to the sciplex-flow wiki!
 
 Sciplex lets you build and run visual workflows powered by your Python functions — no boilerplate, just drag, connect, and execute. Key benefits: faster iteration from idea to running flow, clear visibility of data movement, easy reuse of your own logic as nodes. Most importantly, sciplex lets non-coders become part of the pythonic data workflow.
 
