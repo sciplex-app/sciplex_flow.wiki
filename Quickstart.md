@@ -28,7 +28,7 @@
 
 - Right-click on the node’s output socket and select **View data** → you should see the loaded table
 - Drag in a **Line Plot** node from the **Visuals** library  
-- Select the columns you want to plot and execute the node
+- Select the columns you want to plot in the properties panel and execute the node
 - Use **View data** again to see the plot
 
 ---
