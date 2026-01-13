@@ -1,19 +1,44 @@
 # Nodes
 
+## Script Nodes
 In sciplex, nodes are equivalent to python functions. If you copy-paste the following function into the flow editor
 
 ```
-def f(x, y):
+def function_1(x, y):
     return x*y
 ```
 
-you will see a node with two **input sockets** (the dots on the left side of a node) and one output socket (to the right). This is what we call an inline node, or **script node**.
+you will see a node with two **input sockets** (the dots on the left side of a node) and one output socket (to the right). sciplex-flow automatically detects the number of inputs and outputs and represents them as sockets. Sockets represent data flows and can be connected with each other. In some cases, you want function-inputs to be represented as adjustable parameters rather than socket. Try pasting this:
+
+```
+def function_2(x, y: int=0):
+    return x*y
+```
+
+The new node has only one input socket. The value of `y` can be set in the properties panel. To open that, hover over the node and click the small gear icon. As `y` had type `int`, it is now represented there with a spinbox. 
+
+## Library Nodes
+
 
 # Edges
 
-Nodes are functions, and the edges connecting them are function calls connecting outputs of some nodes to inputs of other nodes. 
+Nodes are functions, which when executed correspond to function calls. Edges connecting nodes represent data flowing from one operation to the other. To understand this, paste the code below again into your workflow.
+
+```
+def SetValue(x: float=0.0):
+    return x
+
+def ComputePower(x, n: float=1.0):
+    return x**n
+
+a = SetValue()
+b = ComputePower(a)
+
+```
+
+Sciplex-flow now detects that `a`, the result of SetValue(), is used in the function call of ComputePower. Therefore there is an edge between the nodes.
 
 
-# Script nodes and library nodes
+
 
 
