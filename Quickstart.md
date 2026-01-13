@@ -6,11 +6,11 @@
 2) **Add data**
 * Upload a file (e.g. csv) to workspace / data files. 
 
-3) **Create your first flow  **
+3) **Create your first flow**
 * Drag in a LoadCSV flow and select your file in the properties panel (gear button on hovering over node). 
 * Click execute (play button). The node should be green now - executed successfully.
 
-4)** Visualize**
+4) **Visualize**
 * Right-click on the node output socket and select "view data". You should see the loaded table. 
 * Drag in a line plot from the visuals libraries and select what you want to plot. Execute that node and "view data" again. You should see a plot.
 
