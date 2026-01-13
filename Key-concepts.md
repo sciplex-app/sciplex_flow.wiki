@@ -46,7 +46,7 @@ When your library is checked, you will find a new section in the left sidebar of
 
 You cannot modify the code of a library node within the flow editor, as it is defined in the library `.py` files.
 
-Node definitions in libraries can be made more granular using the built-in `nodify` decorator, which is discussed [[here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
+Node definitions in libraries can be made more granular using the built-in `nodify` decorator, which is discussed [here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
 
 ---
 
