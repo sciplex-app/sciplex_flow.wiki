@@ -76,7 +76,7 @@ sciplex-flow detects that `a`, the result of `SetValue()`, is used as an argumen
 
 ## Key idea
 
-As shown above, any flow in sciplex corresponds to Python code consisting of function definitions, library imports, and function calls. This is the key concept of sciplex.
+As shown above, any flow in sciplex-flow corresponds to Python code consisting of function definitions, library imports, and function calls. This is the key concept of the app.
 
 This allows you to:
 
@@ -86,4 +86,4 @@ This allows you to:
 ## Limitations
 
 There are, however, some limitations (as of version 0).
-Direct assignments such as `x = 42` are currently not transformed into nodes. Handling global variables requires the use of workspace variables; see this [[section](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
+Direct assignments such as `x = 42` are currently not transformed into nodes. Handling global variables requires the use of workspace variables; see this [section](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
