@@ -4,7 +4,7 @@ The primary goal of sciplex-flow is to provide a way for non-coders to access Py
 
 ## Libraries
 
-As already described in the section on [Library Nodes](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts), you can make use of functions defined in `*.py` files—simply upload them into `workspace/libraries`. You can also define helper files, starting with an underscore. Such functions are callable, but are not choosable for the library sidebar. Use helper libraries to define e.g. custom classes called from your libraries (as is done in the default library).
+As already described in the section on [Library Nodes](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts), you can make use of functions defined in `*.py` files—simply upload them into `workspace/libraries`. You can also define helper files, starting with an underscore. You can import functions from helper files to call them in your library nodes, but those helper files are not selectable as library for the library sidebar. Use helper libraries to define e.g. custom classes called from your libraries (as is done in the default library).
 
 ## Scripts
 
