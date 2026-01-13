@@ -84,4 +84,4 @@ def set_globals():
     workspace["n"] = 20
 ```
 
-defines a variable `a` accessible in all other nodes. In `pylineedit` widgets you can even access these variables in their plain form. For example, you can pass "n" as input for the `bins` attribute in the `Histogram` Node (see visuals default library).
+defines a variable `a` accessible in all other nodes. In `pylineedit` widgets you can even access these variables in their plain form. For example, you can pass "n" as input for the `bins` attribute in the `Histogram` Node (see visuals default library). Existing global variables are accessible via the toolbar (show global variables).
