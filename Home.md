@@ -8,5 +8,5 @@ Please report any issues on the [issue board](https://github.com/sciplex-app/sci
 
 You can run sciplex-flow locally on your computer. We also offer server solutions for team use and scalability, as well as a desktop build if you prefer an app-like experience.
 
-If you would like a demo, please get in touch at sales@sciplex.de
+If you would like a demo, please get in touch at info@sciplex.de
 
