@@ -1,7 +1,5 @@
-# Quickstart
-
 1) Install
-pip install sciplex-flow
+pip install sciplex-flow in your environemnt
 sciplex-flow   # starts the backend (Uvicorn)2) Open the UI  
 If it does not open automatically, visit `http://localhost:8000` in your browser.
 
