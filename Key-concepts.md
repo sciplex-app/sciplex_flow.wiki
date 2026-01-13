@@ -2,7 +2,7 @@
 
 ## Script Nodes
 
-In sciplex, nodes are equivalent to Python functions. If you copy and paste the following function into the flow editor:
+In sciplex-flow, nodes are equivalent to Python functions. If you copy and paste the following function into the flow editor:
 
 ```python
 def function_1(x, y):
