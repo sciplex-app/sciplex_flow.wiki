@@ -1,71 +1,89 @@
 # Nodes
 
 ## Script Nodes
-In sciplex, nodes are equivalent to python functions. If you copy-paste the following function into the flow editor
 
-```
+In sciplex, nodes are equivalent to Python functions. If you copy and paste the following function into the flow editor:
+
+```python
 def function_1(x, y):
     return x*y
 ```
 
-you will see a node with two **input sockets** (the circles on the left side of a node) and one output socket (to the right). sciplex-flow automatically detects the number of inputs and outputs and represents them as sockets. Sockets represent data flows and can be connected with each other. In some cases, you want function-inputs to be represented as adjustable parameters rather than socket. Try pasting this:
+you will see a node with two **input sockets** (the circles on the left side of a node) and one output socket (on the right).
+sciplex-flow automatically detects the number of inputs and outputs and represents them as sockets.
 
-```
-def function_2(x, y: int=0):
+Sockets represent data flows and can be connected with each other. In some cases, you may want function inputs to be represented as adjustable parameters rather than sockets. Try pasting this instead:
+
+```python
+def function_2(x, y: int = 0):
     return x*y
 ```
 
-The new node has only one input socket. The value of `y` can be set in the properties panel. To open that, hover over the node and click the small gear icon. As `y` had type `int`, it is now represented there with a spinbox, default value equal to the function default `0`.
+The new node has only one input socket. The value of `y` can be set in the properties panel. To open it, hover over the node and click the small gear icon. Since `y` has type `int`, it is represented with a spinbox, with a default value equal to the function default (`0`).
 
-Check out the code-button when hovering over the node. A code editor opens, showing you the function you just pasted. Here you can still modify it. 
+Check out the **code button** when hovering over the node. A code editor opens, showing the function you just pasted. You can still modify it there.
+
+---
 
 ## Library Nodes
 
-The nodes we discussed so far is what we call **Script Nodes**. Those are like functions that you define within your code, i.e. you don't import them from a library. Opposite to that there are library nodes. Check out workspace / libraries, where you can see a couple of **default libraries** (data, math, machine learning, transformation, visuals). The functions present in a library are loaded, when checked, to the flow-sidebar. 
+The nodes discussed so far are what we call **Script Nodes**. These are functions that you define directly in the flow editor, i.e. they are not imported from a library.
 
-To try it, create a new file in workspace / libraries "MyLib.py" and paste the code below.
+In contrast, there are **Library Nodes**. Check out `workspace/libraries`, where you can see several **default libraries** (`data`, `math`, `machine learning`, `transformation`, `visuals`).
+The functions contained in a library are loaded into the flow sidebar when the library is checked.
 
-```
-def SetValue(x: float=0.0):
+To try this, create a new file in `workspace/libraries` called `MyLib.py` and paste the following code:
+
+```python
+def SetValue(x: float = 0.0):
     return x
 
-def ComputePower(x, n: float=1.0):
+def ComputePower(x, n: float = 1.0):
     return x**n
 ```
 
-when your library is checked, you will find a new section in the left sidebar of the flow editor called "MyLib". These nodes are now called **library Nodes**. You cannot modify the code of a library node within the flow, as it is defined in the librariy *.py files.
+When your library is checked, you will find a new section in the left sidebar of the flow editor called **MyLib**. The nodes defined there are now **Library Nodes**.
 
-Node definitions in libraries can be made more granular using the in-built nodify decorator, which is discussed [here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
+You cannot modify the code of a library node within the flow editor, as it is defined in the library `.py` files.
+
+Node definitions in libraries can be made more granular using the built-in `nodify` decorator, which is discussed [[here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
+
+---
 
 # Edges
 
-Nodes are functions, which when executed correspond to function calls. Edges connecting nodes represent data flowing from one operation to the other. To understand this, paste the code below again into your workflow.
+Nodes are functions, which, when executed, correspond to function calls.
+Edges connecting nodes represent data flowing from one operation to another.
 
-```
-def SetValue(x: float=0.0):
+To see this in action, paste the following code into your workflow:
+
+```python
+def SetValue(x: float = 0.0):
     return x
 
-def ComputePower(x, n: float=1.0):
+def ComputePower(x, n: float = 1.0):
     return x**n
 
 a = SetValue()
 b = ComputePower(a)
-
 ```
 
-Sciplex-flow now detects that `a`, the result of SetValue(), is used in the function call of ComputePower. Therefore there is an edge between the nodes.
+sciplex-flow detects that `a`, the result of `SetValue()`, is used as an argument in the call to `ComputePower()`. Therefore, an edge is created between the corresponding nodes.
+
+---
 
 # Flows and Python Code
 
 ## Key idea
-We see above that any flow in sciplex corresponds to Python code made of function definitions, library imports and function calls. This is the key concept of sciplex. This allows you to
-- Export or import python code
-- Use LLM's to generate python code which you can transform directly into a flow
+
+As shown above, any flow in sciplex corresponds to Python code consisting of function definitions, library imports, and function calls. This is the key concept of sciplex.
+
+This allows you to:
+
+* Export or import Python code
+* Use LLMs to generate Python code that can be transformed directly into a flow
 
 ## Limitations
-There are, however, limitations (as of Version 0). Direct assignments like `x = 42` are not transformed to a node currently in sciplex. Handling global variables requires you to use workspace variables, see this [section](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
 
-
-
-
-
+There are, however, some limitations (as of version 0).
+Direct assignments such as `x = 42` are currently not transformed into nodes. Handling global variables requires the use of workspace variables; see this [[section](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
