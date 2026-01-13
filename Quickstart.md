@@ -18,5 +18,5 @@
 * Drag in a line plot from the visuals libraries and select what you want to plot. Execute that node and "view data" again. You should see a plot.
 
 
-5) **Save & reload  **
+5) **Save & reload**
 * Save the project to the workspace; reopen it later to continue.
