@@ -2,7 +2,7 @@ sciplex-flow allows you to control how function arguments are converted to param
 
 # The nodify decorator and Attributes
 
-You can import the `nodify` decorator in your libraries with `from sciplex import nodify`. The decorator takes the arguments:
+You can import the `nodify` decorator and the `Attribute` class in your libraries with `from sciplex import nodify, Attribute`. The decorator takes the arguments:
 
 * **icon**: filename of an icon in `workspace/icons` (upload new icons if you want).
 * **Attributes**: an arbitrary number of Attributes. If the name of an attribute matches the name of an input argument of the function you decorate, that attribute is converted to a parameter in the properties panel.
