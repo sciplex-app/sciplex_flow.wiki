@@ -17,7 +17,7 @@ Contains library files (see [here](https://github.com/sciplex-app/sciplex_flow/w
 
 ## Icons
 
-Icons to be displayed in the nodes in the workflow. This folder allows you to upload your own icons to design custom libraries. As with libraries, icons for default libraries are restored upon restarting the app if you delete them.
+Icons to be displayed in the nodes in the workflow. This folder allows you to upload your own icons to design custom libraries (see [here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins) how to do that). As with libraries, icons for default libraries are restored upon restarting the app if you delete them.
 
 ## Projects
 
