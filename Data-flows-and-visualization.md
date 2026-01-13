@@ -39,4 +39,4 @@ When you click on view data, sciplex catches the datatype and renders the result
 
 # Display Nodes
 
-If you want results embedded in your flow, you can use display nodes. Click on "Embed output" in the output socket context menu. A new node is created (which has to be executed) to show the data within the scene. This is currently still in beta.
+If you want results embedded in your flow, you can use display nodes. Click on "Embed output" in the output socket context menu. A new node is created (which has to be executed) to show the data within the scene. This creates thumbnails for figures and **is currently still in beta**.
