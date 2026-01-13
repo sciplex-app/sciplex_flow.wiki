@@ -3,7 +3,7 @@
 When you run sciplex-flow for the first time, a directory is created in **user/sciplex/workspace**. This folder contains four subfolders:
 
 * **files**: the data files you uploaded via the UI.
-* **libraries**: library files (see [[here](https://github.com/sciplex-app/sciplex_flow/wiki/Flow-%E2%86%94-Python-Integration)](https://github.com/sciplex-app/sciplex_flow/wiki/Flow-%E2%86%94-Python-Integration))
+* **libraries**: library files (see [here](https://github.com/sciplex-app/sciplex_flow/wiki/Flow-%E2%86%94-Python-Integration))
 * **icons**: icons used in libraries
 * **projects**: to store flows as JSON
 
@@ -13,7 +13,7 @@ Here you can upload files for analysis in the workflow. For example, upload a CS
 
 ## Libraries
 
-Contains library files (see [[here](https://github.com/sciplex-app/sciplex_flow/wiki/Flow-%E2%86%94-Python-Integration)](https://github.com/sciplex-app/sciplex_flow/wiki/Flow-%E2%86%94-Python-Integration) and [[here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)). Note that default libraries are restored when you delete them upon restarting the app.
+Contains library files (see [here](https://github.com/sciplex-app/sciplex_flow/wiki/Flow-%E2%86%94-Python-Integration) and [here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins)). Note that default libraries are restored when you delete them upon restarting the app.
 
 ## Icons
 
