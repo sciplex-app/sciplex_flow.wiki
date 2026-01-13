@@ -1,11 +1,9 @@
-# head
-
-1) Install
+1) **Install**
 * pip install sciplex-flow in your environemnt
 * Execute sciplex-flow  ->  starts the backend (Uvicorn)2) Open the UI  
 * If it does not open automatically, visit `http://localhost:8000` in your browser.
 
-2) Add data
+2) **Add data**
 Upload a file (e.g. csv) to workspace / data files. 
 
 3) Create your first flow  
