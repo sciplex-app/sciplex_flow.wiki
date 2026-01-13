@@ -4,11 +4,11 @@ The primary goal of sciplex-flow is to provide a way for non-coders to access Py
 
 ## Libraries
 
-As already described in the section on [[Library Nodes](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts)](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts), you can make use of functions defined in `*.py` files—simply upload them into `workspace/libraries`.
+As already described in the section on [Library Nodes](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts), you can make use of functions defined in `*.py` files—simply upload them into `workspace/libraries`.
 
 ## Scripts
 
-You can paste code (see [[here](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts)](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts)) into the flow editor or add it using the **Build from Python Code** button in the toolbar. Different functions will be parsed into individual nodes.
+You can paste code (see [here](https://github.com/sciplex-app/sciplex_flow/wiki/Key-concepts)) into the flow editor or add it using the **Build from Python Code** button in the toolbar. Different functions will be parsed into individual nodes.
 
 ## Flow export to Python (beta)
 
