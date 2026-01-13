@@ -35,6 +35,8 @@ def ComputePower(x, n: float=1.0):
 
 when your library is checked, you will find a new section in the left sidebar of the flow editor called "MyLib". These nodes are now called **library Nodes**. You cannot modify the code of a library node within the flow, as it is defined in the librariy *.py files.
 
+Node definitions in libraries can be made more granular using the in-built nodify decorator, which is discussed [here](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
+
 # Edges
 
 Nodes are functions, which when executed correspond to function calls. Edges connecting nodes represent data flowing from one operation to the other. To understand this, paste the code below again into your workflow.
@@ -52,6 +54,16 @@ b = ComputePower(a)
 ```
 
 Sciplex-flow now detects that `a`, the result of SetValue(), is used in the function call of ComputePower. Therefore there is an edge between the nodes.
+
+# Flows and Python Code
+
+## Key idea
+We see above that any flow in sciplex corresponds to Python code made of function definitions, library imports and function calls. This is the key concept of sciplex. This allows you to
+- Export or import python code
+- Use LLM's to generate python code which you can transform directly into a flow
+
+## Limitations
+There are, however, limitations (as of Version 0). Direct assignments like `x = 42` are not transformed to a node currently in sciplex. Handling global variables requires you to use workspace variables, see this [section](https://github.com/sciplex-app/sciplex_flow/wiki/Sciplex-Built%E2%80%90ins).
 
 
 
