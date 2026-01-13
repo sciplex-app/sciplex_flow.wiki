@@ -15,10 +15,23 @@ def function_2(x, y: int=0):
     return x*y
 ```
 
-The new node has only one input socket. The value of `y` can be set in the properties panel. To open that, hover over the node and click the small gear icon. As `y` had type `int`, it is now represented there with a spinbox. 
+The new node has only one input socket. The value of `y` can be set in the properties panel. To open that, hover over the node and click the small gear icon. As `y` had type `int`, it is now represented there with a spinbox, default value equal to the function default `0`. 
 
 ## Library Nodes
 
+The nodes we discussed so far is what we call **Script Nodes**. Those are like functions that you define within your code, i.e. you don't import them from a library. Opposite to that there are library nodes. Check out workspace / libraries, where you can see a couple of **default libraries** (data, math, machine learning, transformation, visuals). The functions present in a library are loaded, when checked, to the flow-sidebar. 
+
+To try it, create a new file in workspace / libraries "MyLib.py" and paste the code below.
+
+```
+def SetValue(x: float=0.0):
+    return x
+
+def ComputePower(x, n: float=1.0):
+    return x**n
+```
+
+when your library is checked, you will find a new section in the left sidebar of the flow editor called "MyLib". These nodes are now called **library Nodes**. You cannot modify the code of a library node within the flow, as it is defined in the librariy *.py files.
 
 # Edges
 
