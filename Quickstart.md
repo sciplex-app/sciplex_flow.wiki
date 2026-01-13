@@ -2,7 +2,7 @@
 
 ### 1️ **Install**
 
-- Run `pip install sciplex-flow` in your environment  
+- Run `pip install sciplex-flow` in your python environment (Python 3.11+ is required)
 - Execute `sciplex-flow` → starts the backend (Uvicorn)
 
 **Open the UI**
