@@ -11,4 +11,4 @@ You can paste code (see [here](https://github.com/sciplex-app/sciplex_flow/wiki/
 The button "Export Graph as Python" in the toolbar lets you eport the flow as Python code. This is currently still in beta, but works for many cases already.
 
 # Convert script nodes to libraries
-When you right-click on a script node, you can add it to a library. You can also create a new library. When added, you will see the python function in a *.py file in workspace / libraries. Note that the names of nodes in the libraries has to stay unique. If you for example try to save a new "LoadCSV" node, it will not let you unless you deactivate the default `data.py` library in your workspace (checkbox).
+When you right-click on a script node, you can add it to a library. You can also create a new library. When added, you will see the python function in a *.py file in workspace / libraries. Note that the names of nodes in the libraries has to stay unique. If you for example try to save a new "LoadCSV" node, it will not let you unless you deactivate the default `data.py` library in your workspace (checkbox). 
