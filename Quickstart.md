@@ -18,17 +18,15 @@
 
 ### 3️ **Create your first flow**
 
-- Drag in a **LoadCSV** node and select your file in the properties panel  
-  (click the gear icon when hovering over the node)
-- Click **Execute** (play button)  
+- Drag in a **LoadCSV** node and select your file in the properties panel (click the gear icon when hovering over the node)
+- Click **Execute** (play button)
 - The node should turn **green**, indicating successful execution
 
 ---
 
 ### 4️ **Visualize**
 
-- Right-click on the node’s output socket and select **View data**  
-  → you should see the loaded table
+- Right-click on the node’s output socket and select **View data** → you should see the loaded table
 - Drag in a **Line Plot** node from the **Visuals** library  
 - Select the columns you want to plot and execute the node
 - Use **View data** again to see the plot
