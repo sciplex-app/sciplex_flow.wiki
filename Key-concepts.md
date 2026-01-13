@@ -1,6 +1,6 @@
 # Nodes
 
-In sciplex, nodes are equivalent to python functions. If you copy the following function into the flow editor
+In sciplex, nodes are equivalent to python functions. If you copy-paste the following function into the flow editor
 
 ```
 def f(x, y):
